@@ -1,0 +1,7 @@
+# This project uses the Python Standard Library exclusively:
+# - socket
+# - struct
+# - binascii
+# - threading
+# - argparse
+# No external pip dependencies required.
